@@ -1,0 +1,30 @@
+# pixi environments
+.pixi/*
+!.pixi/config.toml
+cat > .gitignore <<'EOF'
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Environments
+.venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model files
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# Results
+results/*
+!results/.gitkeep
+
+# OS
+.DS_Store
+EOF
